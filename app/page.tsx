@@ -379,7 +379,7 @@ export default function PremiumPhotographyBrandWebsite() {
               />
 
               <textarea
-                rows="6"
+                rows={6}
                 placeholder="Tell us about your project"
                 className="w-full p-4 rounded-xl bg-white/10 border border-white/10 outline-none"
               />
